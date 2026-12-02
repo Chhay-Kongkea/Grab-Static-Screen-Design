@@ -21,6 +21,3 @@ A Flutter mobile application that recreates the Grab home screen UI.
 flutter pub get
 flutter run
 ```
-
-## Project Type
-ISTAD – Mobile Development I Homework
